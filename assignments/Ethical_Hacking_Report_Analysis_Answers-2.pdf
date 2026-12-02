@@ -1,0 +1,338 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 3
+/Kids [ 4 0 R 10 0 R 13 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 6588
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 284.9618 24.09449 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 767.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL 152.1582 0 Td (SIMATS ENGINEERING) Tj T* -152.1582 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 731.7008 cm
+q
+BT 1 0 0 1 0 18 Tm 177.2692 0 Td 14 TL /F1 10 Tf .266667 .266667 .266667 rg (ETHICAL HACKING \(ITA14\)) Tj  T* -21.96003 0 Td (Assessment Tool 1 \227 Report Analysis) Tj T* -155.3092 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 705.7008 cm
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F2 9 Tf 0 0 0 rg (Name:) Tj /F1 9 Tf ( ______________________________  ) Tj (  ) Tj /F2 9 Tf (Reg. No.:) Tj /F1 9 Tf ( ____________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 693.7008 cm
+Q
+q
+1 0 0 1 57.02362 668.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (1. Nmap Network Scan: Security Risks and Protection Measures \(20 Marks\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 648.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F3 10.5 Tf 13 TL (A. Analysis of the Report) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 590.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 42.6 Tm /F1 9.4 Tf 13 TL 1.692279 Tw (The scan of target 192.168.1.10 identified HTTP \(port 80\), SSH \(port 22\), and MySQL \(port 3306\), along with) Tj T* 0 Tw 1.007762 Tw (operating-system and service-version information. Open ports are not automatically vulnerabilities, but they show) Tj T* 0 Tw .66521 Tw (which services are reachable and should be reviewed. Exact risk depends on the versions, configuration, network) Tj T* 0 Tw (exposure, and patch status.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 570.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F3 10.5 Tf 13 TL (B. Risks Associated with the Services) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 525.7008 cm
+q
+BT 1 0 0 1 0 29.6 Tm .750697 Tw 13 TL /F1 9.4 Tf 0 0 0 rg (\177) Tj (  ) Tj /F2 9.4 Tf (HTTP \(Port 80\):) Tj /F1 9.4 Tf ( Ordinary HTTP does not encrypt traffic. Login details, session cookies, or other sensitive data) Tj T* 0 Tw .954656 Tw (may be exposed on an untrusted network. An outdated web server or application may also contain known flaws,) Tj T* 0 Tw (weak authentication, insecure file permissions, or injection vulnerabilities.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 480.7008 cm
+q
+BT 1 0 0 1 0 29.6 Tm 2.832425 Tw 13 TL /F1 9.4 Tf 0 0 0 rg (\177) Tj (  ) Tj /F2 9.4 Tf (SSH \(Port 22\):) Tj /F1 9.4 Tf ( SSH provides remote administration. Weak or reused passwords, exposed administrator) Tj T* 0 Tw 1.16958 Tw (accounts, outdated SSH software, or unsafe configuration may allow unauthorized access. A compromised SSH) Tj T* 0 Tw (account can be used to access files or move further into the network.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 435.7008 cm
+q
+BT 1 0 0 1 0 29.6 Tm .269009 Tw 13 TL /F1 9.4 Tf 0 0 0 rg (\177) Tj (  ) Tj /F2 9.4 Tf (MySQL \(Port 3306\):) Tj /F1 9.4 Tf ( If reachable by untrusted hosts, the database may be targeted through password guessing,) Tj T* 0 Tw .284534 Tw (stolen credentials, or exploitation of unpatched software. Excessive database privileges or poor network separation) Tj T* 0 Tw (can expose confidential records and may let an intruder alter or delete data.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 390.7008 cm
+q
+BT 1 0 0 1 0 29.6 Tm .659308 Tw 13 TL /F1 9.4 Tf 0 0 0 rg (\177) Tj (  ) Tj /F2 9.4 Tf (OS and service versions:) Tj /F1 9.4 Tf ( Version details help defenders identify outdated software, but they can also help an) Tj T* 0 Tw .833562 Tw (attacker match services to publicly known vulnerabilities. A version banner alone does not prove that a system is) Tj T* 0 Tw (vulnerable.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 370.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F3 10.5 Tf 13 TL (C. Possible Attack Paths \(High-Level\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 299.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 55.6 Tm /F1 9.4 Tf 13 TL -0.114103 Tw (An attacker who can reach the host might first enumerate exposed services, then look for outdated software or weak) Tj T* 0 Tw -0.120815 Tw (configuration. If a web application is vulnerable, the attacker may try to access unauthorized data. If SSH credentials) Tj T* 0 Tw .679844 Tw (are weak or stolen, the attacker may attempt remote login. If MySQL is unnecessarily exposed or poorly secured,) Tj T* 0 Tw -0.122474 Tw (the attacker may try to access database contents. These possibilities depend on the actual configuration and are not) Tj T* 0 Tw (proof that an attack will succeed.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 279.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F3 10.5 Tf 13 TL (D. Recommended Security Measures) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 260.7008 cm
+q
+BT 1 0 0 1 0 3.6 Tm 13 TL /F1 9.4 Tf 0 0 0 rg (\177) Tj (  Close unused ports and allow only required traffic through a host firewall or network firewall.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 228.7008 cm
+q
+BT 1 0 0 1 0 16.6 Tm .780986 Tw 13 TL /F1 9.4 Tf 0 0 0 rg (\177) Tj (  Use HTTPS with a valid TLS certificate and redirect HTTP traffic to HTTPS; avoid transmitting credentials over) Tj T* 0 Tw (plain HTTP.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 209.7008 cm
+q
+BT 1 0 0 1 0 3.6 Tm 13 TL /F1 9.4 Tf 0 0 0 rg (\177) Tj (  Keep the operating system, web server, SSH service, database, and web applications patched and supported.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 177.7008 cm
+q
+BT 1 0 0 1 0 16.6 Tm 1.104209 Tw 13 TL /F1 9.4 Tf 0 0 0 rg (\177) Tj (  Harden SSH: use key-based authentication where practical, disable direct root login, restrict access to trusted) Tj T* 0 Tw (addresses or VPN, and use multi-factor authentication when supported.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 132.7008 cm
+q
+BT 1 0 0 1 0 29.6 Tm 1.154897 Tw 13 TL /F1 9.4 Tf 0 0 0 rg (\177) Tj (  Restrict MySQL to application servers or approved administrator hosts; do not expose port 3306 to the public) Tj T* 0 Tw 2.710195 Tw (internet. Use strong unique credentials, least-privilege database accounts, and encrypted connections where) Tj T* 0 Tw (needed.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 100.7008 cm
+q
+BT 1 0 0 1 0 16.6 Tm -0.041044 Tw 13 TL /F1 9.4 Tf 0 0 0 rg (\177) Tj (  Review web application security, validate inputs, use parameterized queries, secure sessions, and remove default) Tj T* 0 Tw (accounts and unnecessary modules.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 81.70079 cm
+q
+BT 1 0 0 1 0 3.6 Tm 13 TL /F1 9.4 Tf 0 0 0 rg (\177) Tj (  Monitor logs and alerts, back up important data, run authorized vulnerability scans, and retest after fixes.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+BT
+/F1-0 9 Tf
+10.8 TL
+ET
+BT
+1 0 0 1 89 708.4898 Tm
+(Rajesh Kumar B) Tj
+T*
+ET
+BT
+1 0 0 1 291 708.4898 Tm
+(1911260149) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-BoldOblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/Contents 11 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 12 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+11 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2724
+>>
+stream
+GatU4?$"c3&Ui!/fU#?tNm*:nol]_eD]Es^NMgZs1O[@Q7"Q%d&mtuANq2L_(*N;/M(?0*bTr':!P8SLc^mR!'E!^chcWD?`rj#iN@@WdTqFB);L8+++!9?eHdb,\nq0q!n%QiOEOS?A9V^-#?;cqUP?"'Skb4`u^">kJhU05jki&`CMgo0;r[5$@1eFS9KGKJ&>"g89`.5lAs1$aPY!/O)Rdl:(Dl4:FpbMuAEYtP^7V?:JQ-j7Ar-YDQFa5@,?fglb0a.GME>6HOG`$F2B_8NoA2BoN=_b&ig61#B'DP,@OijMDW_h-,_i%8H)sQ3_'$c@#O_ibd,*NW/.]1l)XaUP2%*3<\>NW;VN@OWI7CFKmS"7^_>MH&7i;fUo1/638a0J2.>$=R&b'ZmjE;3QbGHr2eAos_)D<$s)PL)=H/E<(d[ZksZnS,!BAK'[[%n*UlCp\:c%IYq#V<fG2rmt1cM`5kN/=]QiS6-/0+'+Hd:Oo4*hY80QBcV]kdT]AEAQ+tnOuXCcmcd<R/YXroRRHJMLaF5W>s?d6o(&K+R/TX?T%l-JSKsrERJX+l>Om8bN7Uk"OWMdYU8iq$khkT)koA"N!hX%9W_2R3#AEAf.%0^)Np]=,BYV8#&G:DN'ji6bF[XhbP^<f7RDP0SZ`Hm]#&G:"(H5*Q(MY'bB<+Ia*(h@>+JQmEc?'k_d`GiU.Tt;ufh2l(.ol;!ZfX75*p?Mda"\lb=#/t.\25/$.DnY.+&Ua37lf(O.*q^]c=Y1-*k5jSFD4.''a.M<HR[Ee`O<`O3F?IXAg;.s,"UI+2IL&$<ff`O-rpo1O`%3W3-Z5;'7uu[qc[t$=W&iho4\K*!AC\(%k_S%U6+=+(@gEd]LUM<_BD<_18K(>20+t\F!+>2D,ABJ#JOHJl`jJ5.Y,g+W_aj#Y/dV4[I2?kY\lkk\4jr=NT9d#<`E>N\_=$q($.0H!ED!]?)G`er;6Wucp^P+QK"%m#s$h_$5MS>#%Bh'ZdTOIYNL0RBH3l?FIFg!J["eRAc&-7oJKr+r-fk7s">lgpX\OAG^/<fb%K*MqtOCic=*Q358g?+IucR?Sja[_D/8HtGYDqD64;0GURk/sg4B:i6<'saU1"YYAV52#F+/q1ZDA955$59@OloG(XqH)2XBP],X<f\bgIbgO)<;.lVq_eCe7<P*d3tS>ds1O9J:9Hl0]gGhV*Vk[04;ras0OWg#rjC5o:15%<1Sb_`Ekh[CA&I@a"r;O5*Lh#kd\DHSWM$O)mjabjJF<+jhn?..pZ)<Pu-6n9@N$Y^;n:DogPZepX[H$8-u,nfk(.8P@V+jrsIQ5#G$3u]JlBHqKDd8KfkO/<0^p\&r/@N/Sqim?H\;B02rgZ^cB\4gU;We.UENIaL`>;QkoO(M6&G5j\<1;E<pg3n'D=&2&.1OYt>NlF?[BkkS3`3Sq\$Rrur@bBl@<SJMgEm,mK.M8%AXObZ=%3*4Fu9H0bE#)[S0@$pI5][6=idB6LMBJkN%H_5e:D#]9cgN#uK[U7b#9D0]nN\r5lBQTVf1I;:!7KB+4NVnZ]b,Pm!)3\aV.NS-._Z3,861FYO)Wp)'+-Ee"29F?'73C^Dr@fWl%95Y%&89q*?S[I>%Z(D6?&/,6)RXqND3D=da6>p5N"BLmVk!q-Z`1uZ]$k&7>T:bJl8K8,AZT)6oW5UsMZ2E0n2%DU@l/H099JA"kj7j?[I;\_oL*OTgAa<T[#74F:R2i@9XiKV?jog;IC^P!l!^Qia>C4@V^Gi:;L!J=:Ym<^Y+oBSC";2(U';bdp3!"[U(o.u&)ME8h9r>*+g'9ik*U=MmqjuO_pdoPhluRgEdX7QHU[h@&oQD?N?DkgbB"W0f>2<@?CAmr1"A%`gb6Ckq_V5P/AQn\=a"(o5`bb8i!QTWnGr8c33E<>ok(ETg1`k)H(<LC(Hj,7K>S9Q[!e4$:iHtgFY_,+JO]SD$:_$jZgE=@g\a1oM>Nbi#p?8p#\uKr:0HN+lOEY`rUgL0B2\CHHYp61PR;Fet`6nHKEa3+s!K*4KDJ_t0/nSh-J/Bna@@j,Vmr-6go8gZD"TWK/Y!7CAD$$.S48K.UoBPI<M9SpM.W5)8N%1F=n7Ph9-9SmEO:J'.2Rb'_b8R#2q<SjlIc26%'3Bg*fB2sEi&fJrp,sn82UEC("T1?`9>f=%(2E;D%_7#4e)-J35>h%>7)Q;Gb$A0D0$i=b2`aogOq7VKNP`K_2VF`AN)p)cT%SLsR(iihlahg;6b%,N"m"3e.i*<]=g/cN7sDGo?f-i?9X90OYOR'k^/l^SF?uLX.uB:J*t[+VpPcr`KLT);RAO%C.lnU3F4WPXO6,FK4Jj,=_eJ)-B'I@9F#kDQJ.q@l&Eo0X<A@[j.X+er[$s]0]^"t4K)Q"94XdLUH23toA@d)PeoHp:]'MRg6(6/E>-6.INmRg_oaP=O]3`^j"d46-Bb(Lp=2tp17qhk&@<pfQP&[f*"dT$'d6CEC0ok8Mn-gQ=$b9Zl08Hg$EtjP_s,rm`ROf5X)':R#H<%c1-t+K=%LiaH!0<-.kSjDZ:iMo[74Ri`Bcp:B"T/rX%(F/"1tFYs`MgfIo^\gHGD#;B4M?]h.\=s5doRZ2h`3oP\YN9HM2<b*O4AW'APMDt.Z.VlEnLoR6$JAgC$2BSnLpM!=Z5PG3gfEjf]SZph%_hgB--jQg8!B6q1,Qp42-@(KSu=P&arBh3HFcS^\aHdrV~>
+endstream
+endobj
+12 0 obj
+<<
+/F1 6 0 R
+/F2 8 0 R
+/F3 9 0 R
+>>
+endobj
+13 0 obj
+<<
+/Contents 14 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 12 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+14 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2062
+>>
+stream
+GauHL?#SIU'RfGR\8QGD<4+n6gYGf>2FF`mkZSK6L:f2QATNu)Q)*EN^OG?DEZt`;XJ3[1+@nqXj?<7mF7)arF8Us6c_;S/\YePV0uXI$.uLY]U\.i;]mfP:afr)3KiO?Jcg`h5[Rc]e[*%DT-!<'3A_Dsl%F*afNMQ1qXoG6jchtbSf^&%Kq')7TBqEZqO/'[A^;M&gUZ/n4`Ao$k:_M$>BcPTJ7rc\Lo5.NU_(*)Z-bH)*<P2Fe_e):YA1N?]^QhcSVA3j@8a)<EKE#%9XAs7]7YR,(e6\".RHq!pjd\+&N.gr"fJZhl$X[&i)XE[FO;2(_1:P\p=,i.K_9MdnZhN$q=a6*(>FW<je66uFMLF-QEtTG&Y4dl*@nAP[`C>5IFG/'%-tQnQ%RD2SPsjeof(7(Li]7$F%<0R@27f_J%drs\q'nUWd]-*e-kH8JBlq'[j2EL`Yo][DFK(.JT&1_J@YZdRl!2".W,4DXCN?/4RnhVadC&LKdScB$:smu(V)]>r=h!fI!E#$AX#(3>+*-9>H=8^8I??MBJed^4G$@s>Ue.MR.TLh0Z/HS6]=^*JWQWj@m?,&Cc+o.0QGSZ,J@._0*V.l>KZR'ZO4g1JTpT,Up"!fsF>11K7%u4Imu)F+Z'Q5bWi2/I`(LcRO=s@M+mmaB*6S(>n0!_SeK5mt+/:.BW*KQN?d15&^AMsCoEBZ-7;%nCdi3hXftnd,"ML&FdsESF7fc/aB(;DJ$%(^8Skcfaq=ek&,,,Gf[<F+9`$P@*jC,pAoC&>m*+d<0Q,RrHI\eqJS-*DlLuc!V2isHr`4.jB=W'V5o9(6J'gTrB>tk_^I::q0J31V/IR"084Q,fdNYcE>6%]d^>.KBA"GASXZ?@=MAV,\hOa\Z(KWaoN@mTm1F=S0TRu3Hn;d*lSjaFm<Vap2C(D.TWXo'oA)mQ;=\Y;"?0rdTEB(+;1Y=6?/&8Go=Wil_n07k*JE!!GnQP2.J<N<]j*iJL\F7[B&9IT<(1!t5PIr5_Yk7/A=jK-"ZiW'Kl;_qlb%T3A;!Le70iiUqA4hLF5b6AL1.1U;I?!6.!m0XBgR0%$0r%VWn6[#(Bk`+BgY>Bg4l4lVj4iUt"Si:o!&T&p*@lIf`Q]R,t>VGfJ2OiP>K1;kU:URcbL6<?r,Q/mn`;-CX+^4#"r[j*3(HPq^[L(OpJ[qpp]qNGbk@!p6.m%B]X5#TM7t5/S#!B7.BI&6`A7#S3hkl+nUY'>!*_<Cfp7Yb#G(WMDgeU08$?Z],31<3af``^4E%r-2@u2ZE(p/dqlTHN1ah"39!hoo,\.u)7O<Q>qn<<aG?c"m<L`0^lX`GM55.9q5OVEe]0IY7(dV!k!4fqWSd-Qk&TIM,%$-/scl's<fbN0rJVM5k/YL$JX,JfZ+B@]$';)'<B*:p@EKLa/qa'cI_>C(IZ9%uXc!^S>JjUS=:6Iq3=K)Ie7CD%THoZ*oT?gsHUa#Cc\NSFd:3C6c':cutC;&Jk&#AihaDes]sn!l"+:*1'AGb-M$+^)QQg%P.oQ01W'7D@EsndO,e:^o*a/K&?Le=`LJK<SfKi@+._TD.<+0f<(^:to8#mpdj@H.p)Nd93o>&JQ++QkFeT3^%d8kKA,C/QCiuTj;h*N'D!_0a7-`_h!UVSu4hbdJ)1Dkcq-gC=Dj:\Kr>rGs@t4_^K]/jGp_dg;jLu[?qqK!F_N3HMgd\+":j68G[=8W_FD6r"(=dXrm9sNEY_74V[?*A,FBg%:eZX!hAOQ?&&H$UlNKHCJ`p@S).G\iL'[2Z<I0%"(dXfT02@gq'00iSB"3I5>[B0$1>XA\n$.!f/6Wp*FoeE*>qohG2N$Lg^P,1jZI2\=t8\W[*-K$YMo/q>hQA,N2q/=;j*V72@;XLJb?PY%7/l<PcC`_dFD1XraaNp4oReGeJ9eJfjj>t)b.Zo0l\iR;9B)H_G[]H9f&;F^'L&4M;\,@Yb"[39N$DOlhgQWZicDOkIp+27L'>l@>COU1!MHhr*?.$amT2IK";4DdNSTmfKj67Q1'GcZ1k0cQP*Rj8'2<G0[1]67Sj!cUp4/j~>
+endstream
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000127 00000 n 
+0000000176 00000 n 
+0000000429 00000 n 
+0000007069 00000 n 
+0000007176 00000 n 
+0000007283 00000 n 
+0000007395 00000 n 
+0000007514 00000 n 
+0000007716 00000 n 
+0000010533 00000 n 
+0000010585 00000 n 
+0000010787 00000 n 
+trailer
+<<
+/Size 15
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+12942
+%%EOF
